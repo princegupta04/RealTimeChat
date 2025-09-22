@@ -1,0 +1,68 @@
+# macOS system files
+.DS_Store
+
+# Editor specific files
+.viminfo
+
+# Environment variables (CRUCIAL to ignore)
+.env
+.env.backup # if you have backups like this
+
+# Node.js dependencies
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Composer dependencies (PHP)
+vendor/
+*/vendor/
+**/vendor/
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+public/build/
+public/hot/
+
+# Cache directories
+.cache/
+.temp/
+.tmp/
+*/cache/
+**/cache/
+
+# Laravel specific
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/app/public/
+bootstrap/cache/
+
+# Database
+*.sqlite
+*.db
+
+# Potentially sensitive/generated keys (adjust as needed)
+keys.dev.pub
+keys.tags.pub
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+Thumbs.db
